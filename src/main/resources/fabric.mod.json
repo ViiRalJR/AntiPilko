@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "antipilko",
+  "version": "${version}",
+  "name": "AntiPilko",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/antipilko/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "me.viiral.antipilko.client.AntipilkoDataGenerator"
+    ],
+    "client": [
+      "me.viiral.antipilko.client.AntipilkoClient"
+    ],
+    "main": [
+      "me.viiral.antipilko.Antipilko"
+    ]
+  },
+  "mixins": [
+    "antipilko.mixins.json",
+    {
+      "config": "antipilko.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
